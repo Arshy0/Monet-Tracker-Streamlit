@@ -5,37 +5,41 @@ Aplikasi web pencatatan dan pemantauan arus kas pribadi maupun usaha kecil yang 
 ## Tampilan Aplikasi
 
 ### 1. Dashboard Utama & Ringkasan Transaksi
+
 ![Dashboard Utama](assest/tabel_keuangan.png)
 
 ### 2. Formulir Tambah Transaksi (Sidebar)
+
 ![Sidebar Tambah Transaksi](assest/sidebar.png)
 
 ### 3. Fitur Edit Transaksi & Grafik Distribusi Pengeluaran
+
 ![Edit Transaksi dan Grafik](assest/tabel-edit_data.png)
 
 ### 4. Fitur Hapus Transaksi & Pop-up Konfirmasi
-![Tab Hapus Transaksi](assest/container_hapus-dan-edit_transaksi.png)
+
+![Tab Hapus Transaksi](assest/container_edit_dan_hapus_data)
 
 ![Pop-up Konfirmasi Hapus](assest/pop-up_hapus-transaksi.png)
 
 ## Fitur Utama
 
-* **Input Transaksi (Sidebar)**: Formulir pencatatan pemasukan dan pengeluaran yang dilengkapi pilihan metode pembayaran (`CASH`, `QRIS`, `TRANSFER`), kategori dinamis (termasuk opsi kategori kustom), serta catatan tambahan.
-* **Tabel Transaksi & Filter**: Menampilkan seluruh riwayat transaksi dari database SQLite dengan fitur penyaringan berdasarkan **Bulan** dan **Tipe Transaksi** (`Semua`, `Pemasukan`, `Pengeluaran`).
-* **Ringkasan Transaksi**: Menghitung total pemasukan, total pengeluaran, dan estimasi laba bersih secara otomatis berdasarkan data yang ditampilkan.
-* **Visualisasi Distribusi Pengeluaran**: Grafik donat interaktif (Plotly) untuk melihat proporsi pengeluaran berdasarkan masing-masing kategori.
-* **Edit & Hapus Transaksi**:
-  * **Edit Data**: Memperbarui detail transaksi tertentu berdasarkan ID dengan formulir yang otomatis terisi data sebelumnya.
-  * **Hapus Data**: Menghapus transaksi berdasarkan ID dengan jendela pop-up konfirmasi untuk mencegah penghapusan tidak sengaja.
-* **Ekspor CSV**: Mengunduh laporan transaksi ke dalam format file `.csv` langsung dari halaman utama.
+- **Input Transaksi (Sidebar)**: Formulir pencatatan pemasukan dan pengeluaran yang dilengkapi pilihan metode pembayaran (`CASH`, `QRIS`, `TRANSFER`), kategori dinamis (termasuk opsi kategori kustom), serta catatan tambahan.
+- **Tabel Transaksi & Filter**: Menampilkan seluruh riwayat transaksi dari database SQLite dengan fitur penyaringan berdasarkan **Bulan** dan **Tipe Transaksi** (`Semua`, `Pemasukan`, `Pengeluaran`).
+- **Ringkasan Transaksi**: Menghitung total pemasukan, total pengeluaran, dan estimasi laba bersih secara otomatis berdasarkan data yang ditampilkan.
+- **Visualisasi Distribusi Pengeluaran**: Grafik donat interaktif (Plotly) untuk melihat proporsi pengeluaran berdasarkan masing-masing kategori.
+- **Edit & Hapus Transaksi**:
+  - **Edit Data**: Memperbarui detail transaksi tertentu berdasarkan ID dengan formulir yang otomatis terisi data sebelumnya.
+  - **Hapus Data**: Menghapus transaksi berdasarkan ID dengan jendela pop-up konfirmasi untuk mencegah penghapusan tidak sengaja.
+- **Ekspor CSV**: Mengunduh laporan transaksi ke dalam format file `.csv` langsung dari halaman utama.
 
 ## Teknologi yang Digunakan
 
-* **Python 3**
-* **Streamlit** – Antarmuka web interaktif
-* **SQLite3** – Penyimpanan database lokal (`data_keuangan.db`)
-* **Pandas** – Pengolahan dan pemfilteran data tabel
-* **Plotly Express** – Visualisasi grafik distribusi pengeluaran
+- **Python 3**
+- **Streamlit** – Antarmuka web interaktif
+- **SQLite3** – Penyimpanan database lokal (`data_keuangan.db`)
+- **Pandas** – Pengolahan dan pemfilteran data tabel
+- **Plotly Express** – Visualisasi grafik distribusi pengeluaran
 
 ## Struktur Proyek
 
