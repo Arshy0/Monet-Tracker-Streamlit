@@ -18,7 +18,7 @@ Aplikasi web pencatatan dan pemantauan arus kas pribadi maupun usaha kecil yang 
 
 ### 4. Fitur Hapus Transaksi & Pop-up Konfirmasi
 
-![Tab Hapus Transaksi](assest/container_edit_dan_hapus_data)
+![Tab Hapus Transaksi](assest/container_edit_dan_hapus_data.png)
 
 ![Pop-up Konfirmasi Hapus](assest/pop-up_hapus-transaksi.png)
 
